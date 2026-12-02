@@ -1,0 +1,24 @@
+[project]
+name = "smart-complaint-system"
+version = "1.0.0"
+description = "Smart Complaint Management System (Streamlit + Microsoft SQL Server)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.40",
+    "sqlalchemy>=2.0.30",
+    "pyodbc>=5.1",
+    "pydantic[email]>=2.7",
+    "pydantic-settings>=2.3",
+    "python-dotenv>=1.0",
+    "bcrypt>=4.1",
+    "plotly>=5.22",
+    "pandas>=2.2",
+    "tzdata>=2024.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
